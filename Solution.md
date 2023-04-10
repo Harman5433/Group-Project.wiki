@@ -1,4 +1,4 @@
-## Solution
+## Proposed System
 we built a close loop on/off feedback control system. The purpose of this system is to keep the attic area relatively cool during the summertime.
 * **Sensors used in the system**  
 Two DHT22 sensors for temperature and humidity measurement  
